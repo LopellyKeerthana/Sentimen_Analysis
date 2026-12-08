@@ -136,9 +136,7 @@ dataset.csv| Dataset used for training and testing, if sharing is permitted
 
 Step 1: Clone the Repository
 
-git clone https://github.com/YOUR-USERNAME/sentiment-analysis.git
-
-Replace "YOUR-USERNAME" with your GitHub username.
+git clone https://github.com/LopellyKeerthana/Sentimen_Analysis/tree/main
 
 Step 2: Navigate to the Project Directory
 
