@@ -136,8 +136,7 @@ dataset.csv| Dataset used for training and testing, if sharing is permitted
 
 Step 1: Clone the Repository
 
-git clone https://github.com/LopellyKeerthana/Sentimen_Analysis/tree/main
-
+git clone https://github.com/LopellyKeerthana/Sentimen_Analysis
 Step 2: Navigate to the Project Directory
 
 cd sentiment-analysis
